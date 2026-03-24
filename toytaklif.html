@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation</title>
+    <link rel="stylesheet" href="toy.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="wrapper">
+        <!-- Audio -->
+        <audio id="bg-music" loop>
+            <source src="/music/Izzat Shukurov - Vafodorim.mp3" type="audio/mpeg">
+        </audio>
+
+        <!-- Tugma -->
+        <div class="music-btn" onclick="toggleMusic()">
+            🔊
+        </div>
+        <div class="main-card">
+
+            <h1 class="initials">TAKLIFNOMA</h1>
+            <h2 class="names">UMIDJON 💍 NOZIMA</h2>
+
+            <div class="image-frame">
+                <img src="image/un.jpg">
+            </div>
+
+            <div class="scroll">Pastga suring ↓</div>
+
+            <div class="divider"></div>
+
+            <div class="text-block">
+                <p class="date">06.06.2026</p>
+                <p>SIZNI ENG BAXTLI KUNIMIZGA TAKLIF QILAMIZ 💍</p>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="text-block">
+                <h3>BAXTLI OILA</h3>
+                <p>UCHQO'RG'ON</p>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="gift-box">
+                <h3>TO‘YONA</h3>
+                <p class="card-number">8600 1234 5678 9012</p>
+            </div>
+
+            <div class="image-frame">
+                <img src="image/tabrik2.png">
+            </div>
+
+            <div class="divider"></div>
+
+            <button class="location-btn" onclick="openMap()">
+                📍 LOKATSIYAGA KIRISH
+            </button>
+
+            <div class="divider"></div>
+            <div class="countdown">
+                <h3>TO‘YGACHA QOLDI</h3>
+                <div id="timer"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="toy.js"></script>
+</body>
+
+</html>

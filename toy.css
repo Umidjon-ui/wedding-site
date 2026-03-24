@@ -1,0 +1,221 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f3efe8;
+
+}
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 20px 10px;
+}
+
+.music-btn {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(145deg, #e6c97a, #c9a96e);
+    color: #fff;
+    font-size: 20px;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+
+    cursor: pointer;
+    z-index: 999;
+
+    transition: all 0.3s ease;
+}
+
+/* hover */
+.music-btn:hover {
+    transform: scale(1.1);
+}
+
+/* bosilganda */
+.music-btn:active {
+    transform: scale(0.9);
+}   
+
+.main-card {
+    width: 100%;
+    max-width: 420px;
+    background: linear-gradient(180deg, #f9f6ef, #f1e8d8);
+    border-radius: 25px;
+    padding: 25px 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border: 2px solid #e5d3a3;
+    border-radius: 20px;
+}
+
+.initials {
+    transition: all 0.3s ease;
+    color: #d4af37;
+    font-size: 40px;
+    margin: 20px 0 0 0;
+    display: inline-block;
+    cursor: pointer;
+    font-family: "Playfair Display", serif;
+
+}
+
+.names {
+    transition: all 0.3s ease;
+    font-size: 30px;
+    color: #c9a96e;
+    margin-bottom: 10px;
+    font-family: "Playfair Display", serif;
+
+}
+
+.initials:hover,
+.names:hover {
+    transform: scale(1.1);
+    text-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+    color: RED;
+}
+
+.image-frame {
+    border: 2px solid #e5d3a3;
+    border-radius: 20px;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+.image-frame img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.scroll {
+    font-size: 20px;
+    color: #ff1100;
+    margin-top: 8px;
+    animation: moveDown 1.5s infinite;
+}
+
+/* Pastga harakat animatsiyasi */
+@keyframes moveDown {
+    0% {
+        transform: translateY(0);
+        opacity: 0.7;
+    }
+
+    50% {
+        transform: translateY(8px);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 0.7;
+    }
+}
+
+.divider {
+    height: 3px;
+    background: #e6d8b5;
+    margin: 15px 160px;
+    font-weight: bold;
+    width: 100px;
+
+}
+
+.gift-box {
+    margin: 15px 0;
+    padding: 15px;
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    background: linear-gradient(180deg, #faf6ec, #f1e6d0);
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.4);
+
+    text-align: center;
+}
+
+.gift-box h3 {
+    margin: 0;
+    color: #c9a96e;
+    font-size: 20px;
+}
+
+.card-number {
+    margin-top: 20px;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #333;
+}
+
+
+.location-btn {
+    margin-top: 12px;
+    background: linear-gradient(145deg, #e6c97a, #c9a96e);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+
+    box-shadow:
+        0 4px 10px rgba(0, 0, 0, 0.15),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+
+    transition: all 0.2s ease;
+}
+
+/* Hover effekti */
+.location-btn:hover {
+    background: linear-gradient(145deg, #d4af37, #b8962e);
+    color: red;
+    font-weight: bold;
+    padding: 20px 30px;
+    font-size: 20px;
+
+}
+
+/* BOSILGAN PAYT (eng muhim efekt 🔥) */
+.location-btn:active {
+    transform: scale(0.95);
+    box-shadow:
+        inset 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.text-block {
+    font-size: 14px;
+}
+
+.date {
+    margin: 20px 0 0 0;
+    font-size: 60px;
+    font-family: "Bodoni Moda", serif;
+    font-weight: bold;
+}
+
+.map-block {
+    cursor: pointer;
+}
+
+.map-block img {
+    width: 100%;
+}
+
+#timer {
+    font-size: 30px;
+    font-weight: bold;
+}
